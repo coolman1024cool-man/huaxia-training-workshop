@@ -1,0 +1,26 @@
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+ehthumbs.db
+
+# Office temporary lock files
+~$*.docx
+~$*.xlsx
+~$*.pptx
+*.tmp
+
+# Secrets & environment variables
+.env
+.env.*
+*.key
+*.pem
+credentials.json
+service-account*.json
+
+# Editors & caches
+.vscode/
+.idea/
+__pycache__/
+*.pyc
+node_modules/
